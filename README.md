@@ -35,7 +35,7 @@ At the Ministry of Finance and Planning, [GIAMIS](https://gitlab.com/giamistz/gi
 
 At AbtPS3, the TFRA FIS application is a Spring Boot API and a React client on Material UI, in addition to the OpenSRP Android modules above.
 
-At JAM Solutions, the Zanzibar revenue collection system for local government authorities is Spring Boot and React. At Watabelabs, the safari booking API is Spring Boot.
+At JAM Solutions, [Zan-MUTM](https://github.com/JAM-Solutions/zan-mutm-api) is the Zanzibar revenue collection system for local government authorities. The API is Spring Boot, with Spring Data JPA, Spring Security, Flyway, and Swagger. The [client](https://github.com/JAM-Solutions/zan-mutm-client) is React, Redux, and Material UI. The [point-of-sale client](https://github.com/JAM-Solutions/zan-mutm-pos-client) is Flutter. At Watabelabs, the safari booking API is Spring Boot.
 
 At Digital Square Tanzania, the HPS programme also has DHIS2 HTML reports.
 
@@ -45,13 +45,13 @@ Service code is mostly Go, Java, and PHP.
 
 Go services use Gin and GORM, with PostgreSQL, JWT, Goose migrations, Swagger, and WebSockets, as in [safari-quest-api](https://github.com/miltonisaya/safari-quest-api). [rest-api-go-gin](https://github.com/miltonisaya/rest-api-go-gin) uses Gin and SQL migrations.
 
-Java services use Spring Boot, Spring Data JPA, Spring Security, Flyway, and OpenAPI. Reporting uses JasperReports. [tembea-api](https://github.com/miltonisaya/tembea-api) is a Spring Boot service on PostgreSQL. [spring-boot-chatbot](https://github.com/miltonisaya/spring-boot-chatbot) uses Spring Boot with LangChain4j and Ollama. DHIS2, RapidPro, and OpenSRP integrations are on this Java stack. Organisation services add JHipster and Liquibase on GIAMIS, and Hibernate Spatial with OAuth2 on the wildlife and forest crimes API. TFRA FIS, the Zanzibar revenue API, and the safari booking API use the same Spring Boot shape.
+Java services use Spring Boot, Spring Data JPA, Spring Security, Flyway, and OpenAPI. Reporting uses JasperReports. [tembea-api](https://github.com/miltonisaya/tembea-api) is a Spring Boot service on PostgreSQL. [spring-boot-chatbot](https://github.com/miltonisaya/spring-boot-chatbot) uses Spring Boot with LangChain4j and Ollama. DHIS2, RapidPro, and OpenSRP integrations are on this Java stack. Organisation services add JHipster and Liquibase on GIAMIS, and Hibernate Spatial with OAuth2 on the wildlife and forest crimes API. TFRA FIS, Zan-MUTM, and the safari booking API use the same Spring Boot shape.
 
 Android work is Java on the OpenSRP client libraries linked above. The HTS library uses SQLCipher.
 
 PHP work is Laravel. The UTALII portal is Laravel and Angular, with PostgreSQL, Redis, JWT, and Swagger. The other UTALII API adds Sanctum and spatial queries.
 
-Administration interfaces are TypeScript. Panels use Angular and Angular Material, as in [mama-na-mwana-client](https://github.com/miltonisaya/mama-na-mwana-client) and the GIAMIS client. [angular-openlayers](https://github.com/miltonisaya/angular-openlayers) is Angular with OpenLayers. The UTALII portal client is Angular with Tailwind CSS. Dashboard interfaces use React, Vite, and Tailwind CSS, in [ui-ux-react-tailwind-admin-panel](https://github.com/miltonisaya/ui-ux-react-tailwind-admin-panel) and [vite-react-tailwind-admin-panel](https://github.com/miltonisaya/vite-react-tailwind-admin-panel). TFRA FIS, the wildlife and forest crimes client, and the Zanzibar revenue client use React, Redux, and Material UI. Content sites use Next.js and Payload CMS.
+Administration interfaces are TypeScript. Panels use Angular and Angular Material, as in [mama-na-mwana-client](https://github.com/miltonisaya/mama-na-mwana-client) and the GIAMIS client. [angular-openlayers](https://github.com/miltonisaya/angular-openlayers) is Angular with OpenLayers. The UTALII portal client is Angular with Tailwind CSS. Dashboard interfaces use React, Vite, and Tailwind CSS, in [ui-ux-react-tailwind-admin-panel](https://github.com/miltonisaya/ui-ux-react-tailwind-admin-panel) and [vite-react-tailwind-admin-panel](https://github.com/miltonisaya/vite-react-tailwind-admin-panel). TFRA FIS, the wildlife and forest crimes client, and Zan-MUTM use React, Redux, and Material UI. Content sites use Next.js and Payload CMS.
 
 DHIS2 applications are JavaScript, on the DHIS2 app runtime, React, and Redux, in [dhis2-app-reports](https://github.com/miltonisaya/dhis2-app-reports) and [imes-public-portal](https://github.com/miltonisaya/imes-public-portal). [shopit-api](https://github.com/miltonisaya/shopit-api) is Express with MongoDB.
 
