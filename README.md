@@ -25,19 +25,32 @@ An Android library, in Java, for the orphans and vulnerable children workflow, w
 **[OpenSRP HTS](https://github.com/Digital-Square-Tanzania/opensrp-client-chw-hts)**
 An Android library, in Java, for HIV testing services, with Digital Square Tanzania. It links HTS to the other community modules. Related modules with my commits are TB and leprosy, GE, health facility, GBV, HPS, NCD, and [RDT capture](https://github.com/Digital-Square-Tanzania/rdt-capture).
 
-## Organisation work
+**[MNRT portal](https://gitlab.com/zechtz/MnrtPortal)**
+The portal for the Ministry of Natural Resources and Tourism, at UTALII. Laravel and Angular, with PostgreSQL, Redis, and JWT.
 
-At UTALII, the main system is the [MNRT portal](https://gitlab.com/zechtz/MnrtPortal): Laravel and Angular, with PostgreSQL, Redis, and JWT. The Wildlife and Forest Crimes Information System is a Spring Boot API on PostgreSQL, with Flyway, Hibernate Spatial, OAuth2, and JasperReports, and a React client on Material UI. A second Laravel API there uses JWT, Sanctum, and spatial queries.
+**[Wildlife and Forest Crimes Information System](https://github.com/UTALII/wfcis-api)**
+A Spring Boot API on PostgreSQL, with Flyway, Hibernate Spatial, OAuth2, and JasperReports. The [client](https://github.com/UTALII/wfcis-client) is React on Material UI.
 
-At the Ministry of Finance and Planning, [GIAMIS](https://gitlab.com/giamistz/giamis-backend) (Government Internal Audit Management Information System) is a JHipster service on Spring Boot, with PostgreSQL, Liquibase, JWT, Ehcache, and Hibernate Envers. The [frontend](https://gitlab.com/giamistz/frontend) is Angular and Angular Material.
+**[UTALII Laravel API](https://github.com/UTALII/taiapp-api)**
+A Laravel service at UTALII. It uses JWT, Sanctum, and spatial queries.
 
-[PlanRep](https://gitlab.com/tanzania-ps3/planrep) is the planning, budgeting, and reporting system for local government authorities. It exchanges data with DHIS2, FFARS, IFMIS, and the Muungano gateway.
+**[GIAMIS](https://gitlab.com/giamistz/giamis-backend)**
+Government Internal Audit Management Information System, for the Ministry of Finance and Planning. A JHipster service on Spring Boot, with PostgreSQL, Liquibase, JWT, Ehcache, and Hibernate Envers. The [frontend](https://gitlab.com/giamistz/frontend) is Angular and Angular Material.
 
-At AbtPS3, the TFRA FIS application is a Spring Boot API and a React client on Material UI, in addition to the OpenSRP Android modules above.
+**[PlanRep](https://gitlab.com/tanzania-ps3/planrep)**
+Planning, budgeting, and reporting for local government authorities. It exchanges data with DHIS2, FFARS, IFMIS, and the Muungano gateway.
 
-At JAM Solutions, [Zan-MUTM](https://github.com/JAM-Solutions/zan-mutm-api) is the Zanzibar revenue collection system for local government authorities. The API is Spring Boot, with Spring Data JPA, Spring Security, Flyway, and Swagger. The [client](https://github.com/JAM-Solutions/zan-mutm-client) is React, Redux, and Material UI. The [point-of-sale client](https://github.com/JAM-Solutions/zan-mutm-pos-client) is Flutter. At Watabelabs, the safari booking API is Spring Boot.
+**[TFRA FIS](https://github.com/AbtPS3/tfra-api)**
+A Spring Boot API and a [React client](https://github.com/AbtPS3/tfra-client) on Material UI, with AbtPS3.
 
-At Digital Square Tanzania, the HPS programme also has DHIS2 HTML reports.
+**[Zan-MUTM](https://github.com/JAM-Solutions/zan-mutm-api)**
+Zanzibar revenue collection for local government authorities, with JAM Solutions. The API is Spring Boot, with Spring Data JPA, Spring Security, Flyway, and Swagger. The [client](https://github.com/JAM-Solutions/zan-mutm-client) is React, Redux, and Material UI. The [point-of-sale client](https://github.com/JAM-Solutions/zan-mutm-pos-client) is Flutter.
+
+**[Safari booking API](https://github.com/watabelabs/safari-booking-api)**
+A Spring Boot API at Watabelabs.
+
+**[HPS DHIS2 reports](https://github.com/Digital-Square-Tanzania/ucs-hps-dhis2-reports)**
+HTML reports for the HPS programme, with Digital Square Tanzania.
 
 ## Technologies
 
